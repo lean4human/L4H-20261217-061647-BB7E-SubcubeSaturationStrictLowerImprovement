@@ -9,5 +9,35 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-061647-BB7E-SubcubeSaturationStrictLowerImprovement",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "d928c72a0d3144fabfe0a2afeaa28dad9a1d3d015bfedda4ce05e862c2d6c170",
+      "source": {
+        "revision": "13ede36c527422ec3fb23616ec50b7857369cd3e",
+        "path": "README.md",
+        "sha256": "5d25f3022fd39fe90a9e4e1e0013a1ca144e326bcce9d298d5818c667e3abbbe",
+        "authors": [
+          "Natasha Morrison",
+          "Jonathan A. Noel",
+          "Alex Scott"
+        ],
+        "locator": "Open Problem Garden, node 60002, Problem, improving the lower bound",
+        "prior_credit": "Jon Noel posted the question in Open Problem Garden. The discussion credits Morrison, Noel and Scott with the lower bound. The problem leaves the size of the improvement open."
+      },
+      "reading": {
+        "en": {
+          "statement": "For every fixed $m\\ge 2$, do there exist a real $\\delta>0$ and a natural number $D$ such that for every $d\\ge D$, every saturated graph has at least $(m-1+\\delta)2^d$ edges?",
+          "title": "Can the leading coefficient in the lower bound for subcube saturation be improved?",
+          "value": "Allow any positive increase in the leading coefficient for each fixed forbidden dimension. The estimate must hold for every saturated graph."
+        },
+        "zh": {
+          "statement": "对每个固定的 $m\\ge 2$，是否都存在实数 $\\delta>0$ 和自然数 $D$，使得对所有 $d\\ge D$，每个饱和图的边数都至少为 $(m-1+\\delta)2^d$？",
+          "title": "子立方体饱和数的下界能否改进主项系数？",
+          "value": "对每个固定的禁用维数，主项系数增加任意正常数即可。估计须覆盖所有饱和图。"
+        }
+      }
+    }
+  }
 }
