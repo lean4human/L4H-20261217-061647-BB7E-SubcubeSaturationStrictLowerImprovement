@@ -1,0 +1,61 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "维数二时禁图为四圈，恰有四个不同的顶点。",
+      "clause": "fixed",
+      "conclusion": "范围包括每个固定维数，不将禁图维数随宿主增长。",
+      "definitions": "该维数给出二的相应次幂个词组成的禁图顶点集。",
+      "dependencies": "尾部起点可增大至禁图维数，故小维数不影响结论。",
+      "hypotheses": "下界为二排除禁图本身只是一条边的退化情形。",
+      "nonvacuity": "对任意固定值都有无穷多个不小于它的宿主维数。",
+      "quantifiers": "先任取一个至少为二的禁图维数，再决定后续常数。",
+      "scope_and_credit": "与原文固定禁图维数再令宿主增长的范围相同。",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "禁图维数二时主项从一提高到一加某个正量。",
+      "clause": "gap",
+      "conclusion": "规范化下极限要严格大于旧主项系数。",
+      "definitions": "实数维数先减一再加正增量，整体乘以顶点数。",
+      "dependencies": "下极限若严格超过原系数，取差的一半即可形成尾界。",
+      "hypotheses": "不能用随宿主增长而趋零的增量充当固定增益。",
+      "nonvacuity": "实数中存在正增量候选，是否为统一下界仍有实质内容。",
+      "quantifiers": "选取依赖禁图维数的单一正增量覆盖以后全部维数。",
+      "scope_and_credit": "原页未规定改进方式，投稿指明这里讨论主项系数。",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "可把阈值增至禁图维数，从而所有宿主都有禁图。",
+      "clause": "tail",
+      "conclusion": "结论覆盖一整个无限尾部，只有稀疏子列不能满足。",
+      "definitions": "宿主维数取自然数，阈值仅控制结论开始生效之处。",
+      "dependencies": "尾部量化对应上极限或下极限中的最终界。",
+      "hypotheses": "阈值可以依赖固定的禁图维数，不得随待检的维数改变。",
+      "nonvacuity": "任给起点都有更大的整数维数，无法通过空域成立。",
+      "quantifiers": "先选正改进量和阈值，再对超过阈值或等于阈值的每个维数判断。",
+      "scope_and_credit": "原页要求充分大维数，特殊维数构造不足以回答此问。",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "若只找一张稠密饱和图，将无法限制其他更稀疏的图。",
+      "clause": "lower",
+      "conclusion": "此比较覆盖最优图，等价于对最小值提出更强下界。",
+      "definitions": "边数转为实数后位于不等式右端，新增主项为左端。",
+      "dependencies": "弱饱和精确值减去低阶项只给旧下界，不能自动产生正增量。",
+      "hypotheses": "假设普通饱和，已有禁图的半饱和图不在量化域内。",
+      "nonvacuity": "有限边集从空图贪心扩张，总有实际的最小饱和图。",
+      "quantifiers": "在尾部每个宿主内任取一个饱和图都要满足比较。",
+      "scope_and_credit": "原论文第三页给出的基线支持比较，不承担新结论。",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "f266797714effe4bed323100c3acbaace1631f94a57158aeefba551046aa8e9e",
+  "repository": "lean4human/L4H-20261217-061647-BB7E-SubcubeSaturationStrictLowerImprovement",
+  "reviewer_operation": "site-review-VT7y3vvvR89UI4NkSlKfgJ1yiz1eK_PQd6B8cPmOFoE",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "原页下界改进拆为独立问题，要求每一固定禁用维数都能把旧主系数增加某个正常数。检查实数加减顺序，阈值不依赖图，结论必须对所有普通饱和图有效。",
+  "source_digest": "5d25f3022fd39fe90a9e4e1e0013a1ca144e326bcce9d298d5818c667e3abbbe",
+  "target_id": "proposition"
+}

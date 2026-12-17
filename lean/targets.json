@@ -12,20 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "open-question",
-      "state": "preparing",
-      "target_digest": "d928c72a0d3144fabfe0a2afeaa28dad9a1d3d015bfedda4ce05e862c2d6c170",
-      "source": {
-        "revision": "13ede36c527422ec3fb23616ec50b7857369cd3e",
-        "path": "README.md",
-        "sha256": "5d25f3022fd39fe90a9e4e1e0013a1ca144e326bcce9d298d5818c667e3abbbe",
-        "authors": [
-          "Natasha Morrison",
-          "Jonathan A. Noel",
-          "Alex Scott"
-        ],
-        "locator": "Open Problem Garden, node 60002, Problem, improving the lower bound",
-        "prior_credit": "Jon Noel posted the question in Open Problem Garden. The discussion credits Morrison, Noel and Scott with the lower bound. The problem leaves the size of the improvement open."
-      },
       "reading": {
         "en": {
           "statement": "For every fixed $m\\ge 2$, do there exist a real $\\delta>0$ and a natural number $D$ such that for every $d\\ge D$, every saturated graph has at least $(m-1+\\delta)2^d$ edges?",
@@ -37,7 +23,45 @@
           "title": "子立方体饱和数的下界能否改进主项系数？",
           "value": "对每个固定的禁用维数，主项系数增加任意正常数即可。估计须覆盖所有饱和图。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "At equal dimensions deleting one edge suffices and two missing edges cannot work. Eventual bounds may start beyond that dimension.",
+        "correspondence": {
+          "conclusion": "For every fixed $m\\ge 2$, do there exist a real $\\delta>0$ and a natural number $D$ such that for every $d\\ge D$, every saturated graph has at least $(m-1+\\delta)2^d$ edges?",
+          "correspondence": "The published coefficient is the forbidden dimension minus one. Bounding every saturated graph from below bounds the minimum. Any strictly larger leading coefficient works by taking half the difference as the gap and absorbing the vanishing error in the other half. Conversely a positive gap gives such a coefficient directly.",
+          "definitions": "Map both endpoints of each edge of the smaller cube and require every resulting edge to belong to the host. The host vertex set stays fixed even for isolated vertices. Only single additions to the original graph count.",
+          "hypotheses": "For a finite simple graph with edge set $E$, a spanning edge set $F$ is saturated for a family $\\mathcal C$ of forbidden edge sets if it contains none of them but adding any one missing host edge creates one. Write $\\operatorname{sat}$ for the fewest edges in such an $F$. The cube $Q_d$ has binary words of length $d$ as vertices and edges between words differing in exactly one coordinate. Take all edge sets of copies of $Q_m$ in $Q_d$ as $\\mathcal C$. A copy is an injective map of vertices that preserves edges.",
+          "reviewer": "site-review-VT7y3vvvR89UI4NkSlKfgJ1yiz1eK_PQd6B8cPmOFoE",
+          "scope": "The two adjacent asymptotic bounds specify leading coefficients after division by the vertex count. We read improvement at this scale. The gap and the threshold may depend on the fixed forbidden dimension. The two questions choose them independently. A gain that vanishes after normalization or applies only along a subsequence does not give this strict improvement.",
+          "source_statement": "Improve the upper and lower bounds on $ \\text{sat}(Q_d,Q_m) $ for fixed $ m $ and large $ d $."
+        },
+        "dependencies": "Finite sets, cardinality, real arithmetic and order.",
+        "domains": "Finite binary cubes and all injective copies of the smaller cube. The smaller dimension is at least two.",
+        "evidence": {
+          "audit_sha256": "b09a1eced5dcbc4a737f33464ef29dec007d807dc5250cb5ccd96fc5cd523a92",
+          "owner_pull_request": 1,
+          "proposal_sha256": "f266797714effe4bed323100c3acbaace1631f94a57158aeefba551046aa8e9e"
+        },
+        "nonvacuity": "Begin with no edges and greedily add a host edge whenever this creates no forbidden copy. Finiteness gives a saturated spanning subgraph.",
+        "preparer": "site-publication-13ede36c527422ec3fb23616ec50b7857369cd3e",
+        "reviewer": "site-review-VT7y3vvvR89UI4NkSlKfgJ1yiz1eK_PQd6B8cPmOFoE",
+        "source_sha256": "5d25f3022fd39fe90a9e4e1e0013a1ca144e326bcce9d298d5818c667e3abbbe",
+        "target_digest": "d928c72a0d3144fabfe0a2afeaa28dad9a1d3d015bfedda4ce05e862c2d6c170"
+      },
+      "source": {
+        "authors": [
+          "Natasha Morrison",
+          "Jonathan A. Noel",
+          "Alex Scott"
+        ],
+        "locator": "Open Problem Garden, node 60002, Problem, improving the lower bound",
+        "path": "README.md",
+        "prior_credit": "Jon Noel posted the question in Open Problem Garden. The discussion credits Morrison, Noel and Scott with the lower bound. The problem leaves the size of the improvement open.",
+        "revision": "13ede36c527422ec3fb23616ec50b7857369cd3e",
+        "sha256": "5d25f3022fd39fe90a9e4e1e0013a1ca144e326bcce9d298d5818c667e3abbbe"
+      },
+      "state": "ready",
+      "target_digest": "d928c72a0d3144fabfe0a2afeaa28dad9a1d3d015bfedda4ce05e862c2d6c170"
     }
   }
 }
